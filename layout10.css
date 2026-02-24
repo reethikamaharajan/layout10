@@ -1,0 +1,277 @@
+.search1{
+    width:400px;
+    height:50px;
+    margin-right: 300px;
+    margin-left: 200px;
+}
+.nav1 a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.nav1{
+    display: flex;
+    gap:50px;
+}
+.navbar1{
+    background-color: #1C49C2;
+}
+.list1a{
+    gap:30px;
+    margin-left: 300px;
+    color: white;
+}
+.save{
+    width:200px;
+    height:50px;
+    margin-right:100px;
+    padding:3px;
+    text-align: center;
+}
+.diamond{
+    background-color: red;
+    border-radius: 20px;
+    width:100px;
+    margin-left: 450px;
+}
+.atn{
+    width:200px;
+}
+.umbrella{
+    background-color: #98FB98;
+    width:100%;
+}
+.scarf{
+    margin-left: 350px;
+}
+.btn{
+    width:200px;
+    margin-left: 400px;
+}
+.rain{
+    background-color:#98FB98 ;
+    width:100%;
+}
+.back3{
+    width:400px;
+    height:200px;
+    padding:30px;
+}
+.dogs{
+    background-color: #98FB98;
+    width:100%;
+}
+.fortyper{
+    margin-left: 200px;
+}
+.ctn{
+    width: 200px;
+    margin-right: 350px;
+}
+.col1{
+    background-color: #98FB98;
+}
+.vetri{
+    height:362px;
+}
+.IQ{
+    height:313px;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #1C49C2; 
+    border-radius: 50%;
+    padding: 15px;
+}
+.ZESTY{
+    margin-left: 200px;
+}
+.shopandsave{
+    width:200px;
+    margin-top: 100px;
+}
+.store1{
+    background-color: #1C49C2;
+    border-radius: 40px;
+}
+.store{
+    margin: auto;
+    padding:auto;
+    width:80%;
+}
+.savethirtyfive{
+    border-radius:50%;
+    padding:10px;
+    text-align: center;
+    width:100px;
+    margin-top: 30px;
+    margin-left: 60px;
+}
+.buy1{
+    margin-left: 250px;
+}
+.buy2{
+    margin-left: 500px;
+    width:200px;
+    height:50px;
+}
+.buy{
+    background-color: #98FB98;
+}
+.tra1{
+    position: relative;
+}
+.trai1{
+    position: absolute;
+    top:80%;
+    left:5%;
+    background-color: #1C49C2;
+    color: white;
+    width:90%;
+    height:55px;
+}
+.tra2{
+    position: relative;
+}
+.trai2{
+    position: absolute;
+    top:80%;
+    left:5%;
+    background-color: #1C49C2;
+    color: white;
+    width:90%;
+    height:55px;
+}
+.tra3{
+    position: relative;
+}
+.trai3{
+    position: absolute;
+    top:80%;
+    left:5%;
+    background-color: #1C49C2;
+    color: white;
+     width:90%;
+    height:55px;
+}
+.tra4{
+    position: relative;
+}
+.trai4{
+    position: absolute;
+    top:80%;
+    left:5%;
+    background-color: #1C49C2;
+    color: white;
+     width:90%;
+    height:55px;
+}
+footer{
+    background-color: #1C49C2;
+}
+.background1{
+    background-image: url("image/back1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height:100vh;
+    position:relative; 
+}
+.mission{
+    position: absolute;
+    top:70%;
+    left:30%;
+    background-color: black;
+    color: white;
+}
+.anything{
+    background-color: #98FB98;
+}
+.ten{
+    margin-left: 60px;
+}
+.ten1{
+    background-color: #98FB98;
+}
+.contact1{
+    gap:50px;
+}
+.etn{
+    margin-left: 800px;
+}
+.arrow{
+    border-radius: 50%;
+    width:40px;
+    height:40px;
+    text-align: center;
+    margin-top: 20px;
+}
+.return{
+  gap:800px;
+  background-color: #98FB98;
+ 
+}
+.cus{
+    margin-left: 100px;
+}
+.pass{
+    width:300px;
+}
+.email{
+    width:330px;
+}
+.ftn{
+    width:100px;
+    margin-left: 150px;
+}
+.forgot{
+    margin-left: 120px;
+}
+.gtn{
+ width:150px;
+}
+.register{
+    margin-left: 300px;
+}
+.or{
+    margin-left: 300px;
+    margin-top: 50px;
+}
+.popup{
+    border:2px solid black;
+    width:80%;
+    padding:auto;
+    margin:auto;
+}
+.popup-content{
+    padding:10px;
+}
+.htn{
+    width:200px;
+}
+.nav2{
+    margin-left: 300px;
+    display: flex;
+    gap:40px;
+}
+.cart-sidebar{
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    height: 100%;
+    background: white;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.3);
+    padding: 20px;
+    transition: 0.4s ease;
+    z-index: 9999;
+}
+
+.cart-sidebar.active{
+    right: 0;
+}
+
+.cart-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
